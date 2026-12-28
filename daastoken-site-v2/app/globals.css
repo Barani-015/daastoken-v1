@@ -1,0 +1,24 @@
+:root{--u:calc(100vw / 1024)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#070920;color:#fff;font-family:Figtree,sans-serif;overflow-x:hidden}
+button,a{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-decoration:none}
+main{position:relative;height:calc(1536*var(--u));background:url(/art.jpg) 0 0/100% 100%}
+main>div>div,main>div{position:absolute}main>div:not([id]){position:static}
+header{position:fixed;inset:0 0 auto;height:calc(47*var(--u));background:#080a1d;border-bottom:1px solid #6d69a833;z-index:5}
+header>*,header nav button,main button,main .t,main .btn,main i{position:absolute}
+header nav button{font-size:calc(11.5*var(--u));font-weight:500;white-space:nowrap}
+nav button.on::after{content:'';position:absolute;left:-10px;right:-10px;top:calc(21*var(--u));height:2px;background:#b45cff;box-shadow:0 0 8px #b45cff}
+.t{transform:translateY(-50%);white-space:nowrap;line-height:1.2}
+.b{font-weight:600}.grad{background:linear-gradient(90deg,#b44cff,#10d5f0);-webkit-background-clip:text;color:transparent}
+.btn{display:flex;align-items:center;justify-content:center;border:1px solid #8f7cf0;border-radius:99px;font-size:calc(10.5*var(--u));font-weight:600;white-space:nowrap;z-index:1}
+.fill{background:linear-gradient(90deg,#c23cf5,#14bdee);border:0}.round{border-color:#fff}
+.tag{font-size:calc(7.5*var(--u));letter-spacing:.18em}
+.num{font-size:calc(54*var(--u));font-weight:300;color:#7775b0}
+.link{font-size:calc(11*var(--u))}.small{font-size:calc(9.5*var(--u))}
+.dash{background:#a77cff}
+.burger{display:none}
+.stage{position:fixed;inset:0;pointer-events:none;z-index:2}
+#toast{position:fixed;bottom:16px;left:50%;translate:-50%;background:#14142a;padding:4px 14px;border-radius:99px;z-index:6;opacity:0;font-size:13px}
+dialog{margin:auto;width:min(90vw,960px);background:#080a1f;color:#fff;padding:12px}video{width:100%}
+@media(max-width:700px){.burger{display:block;right:8px;top:0;font-size:calc(30*var(--u))}header>.btn{display:none}
+header nav{display:none}header nav.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#080a1d;padding:8px}header nav.open button{position:static;font-size:15px;padding:8px}}

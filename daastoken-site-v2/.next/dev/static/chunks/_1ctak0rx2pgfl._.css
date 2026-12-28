@@ -1,0 +1,310 @@
+/* [project]/node_modules/@fontsource/figtree/300.css [app-client] (css) */
+@font-face {
+  font-family: Figtree;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300;
+  src: url("../media/figtree-latin-ext-300-normal.19nava99oo_dk.woff2") format("woff2");
+  unicode-range: U+D, U+20, U+A0, U+100-113, U+116-127, U+12A-12B, U+12E-130, U+132-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-161, U+164-165, U+16A-17E, U+1CD-1CE, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020, U+20B9;
+}
+
+@font-face {
+  font-family: Figtree;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300;
+  src: url("../media/figtree-latin-300-normal.0unk3cv14vnxh.woff2") format("woff2");
+  unicode-range: U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+
+@font-face {
+  font-family: Figtree;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300;
+  src: url("../media/figtree-extra-300-normal.0xydlccjblcum.woff2") format("woff2");
+  unicode-range: U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328, U+2021, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2196-2199, U+2260, U+2264-2265;
+}
+
+/* [project]/node_modules/@fontsource/figtree/400.css [app-client] (css) */
+@font-face {
+  font-family: Figtree;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("../media/figtree-latin-ext-400-normal.0jxdm5_ft8xo6.woff2") format("woff2");
+  unicode-range: U+D, U+20, U+A0, U+100-113, U+116-127, U+12A-12B, U+12E-130, U+132-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-161, U+164-165, U+16A-17E, U+1CD-1CE, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020, U+20B9;
+}
+
+@font-face {
+  font-family: Figtree;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("../media/figtree-latin-400-normal.207t9yck9z50g.woff2") format("woff2");
+  unicode-range: U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+
+@font-face {
+  font-family: Figtree;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("../media/figtree-extra-400-normal.0tlxpf5tp_5-t.woff2") format("woff2");
+  unicode-range: U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328, U+2021, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2196-2199, U+2260, U+2264-2265;
+}
+
+/* [project]/node_modules/@fontsource/figtree/500.css [app-client] (css) */
+@font-face {
+  font-family: Figtree;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url("../media/figtree-latin-ext-500-normal.1yf5wnar6c3lb.woff2") format("woff2");
+  unicode-range: U+D, U+20, U+A0, U+100-113, U+116-127, U+12A-12B, U+12E-130, U+132-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-161, U+164-165, U+16A-17E, U+1CD-1CE, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020, U+20B9;
+}
+
+@font-face {
+  font-family: Figtree;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url("../media/figtree-latin-500-normal.1yq0avymlm40o.woff2") format("woff2");
+  unicode-range: U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+
+@font-face {
+  font-family: Figtree;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url("../media/figtree-extra-500-normal.0owb23qb4f3aa.woff2") format("woff2");
+  unicode-range: U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328, U+2021, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2196-2199, U+2260, U+2264-2265;
+}
+
+/* [project]/node_modules/@fontsource/figtree/600.css [app-client] (css) */
+@font-face {
+  font-family: Figtree;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url("../media/figtree-latin-ext-600-normal.4580ghtfe81q-.woff2") format("woff2");
+  unicode-range: U+D, U+20, U+A0, U+100-113, U+116-127, U+12A-12B, U+12E-130, U+132-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-161, U+164-165, U+16A-17E, U+1CD-1CE, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020, U+20B9;
+}
+
+@font-face {
+  font-family: Figtree;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url("../media/figtree-latin-600-normal.0cf9q-748ezji.woff2") format("woff2");
+  unicode-range: U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+
+@font-face {
+  font-family: Figtree;
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url("../media/figtree-extra-600-normal.2hbp4fffckt1s.woff2") format("woff2");
+  unicode-range: U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328, U+2021, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2196-2199, U+2260, U+2264-2265;
+}
+
+/* [project]/app/globals.css [app-client] (css) */
+:root {
+  --u: calc(100vw / 1024);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  color: #fff;
+  background: #070920;
+  font-family: Figtree, sans-serif;
+  overflow-x: hidden;
+}
+
+button, a {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  text-decoration: none;
+}
+
+main {
+  height: calc(1536*var(--u));
+  background: url("/art.jpg") 0 0 / 100% 100%;
+  position: relative;
+}
+
+main > div > div, main > div {
+  position: absolute;
+}
+
+main > div:not([id]) {
+  position: static;
+}
+
+header {
+  height: calc(47*var(--u));
+  z-index: 5;
+  background: #080a1d;
+  border-bottom: 1px solid #6d69a833;
+  position: fixed;
+  inset: 0 0 auto;
+}
+
+header > *, header nav button, main button, main .t, main .btn, main i {
+  position: absolute;
+}
+
+header nav button {
+  font-size: calc(11.5*var(--u));
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+nav button.on:after {
+  content: "";
+  left: -10px;
+  right: -10px;
+  top: calc(21*var(--u));
+  background: #b45cff;
+  height: 2px;
+  position: absolute;
+  box-shadow: 0 0 8px #b45cff;
+}
+
+.t {
+  white-space: nowrap;
+  line-height: 1.2;
+  transform: translateY(-50%);
+}
+
+.b {
+  font-weight: 600;
+}
+
+.grad {
+  background: linear-gradient(90deg, #b44cff, #10d5f0);
+  color: #0000;
+  -webkit-background-clip: text;
+}
+
+.btn {
+  font-size: calc(10.5*var(--u));
+  white-space: nowrap;
+  z-index: 1;
+  border: 1px solid #8f7cf0;
+  border-radius: 99px;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  display: flex;
+}
+
+.fill {
+  background: linear-gradient(90deg, #c23cf5, #14bdee);
+  border: 0;
+}
+
+.round {
+  border-color: #fff;
+}
+
+.tag {
+  font-size: calc(7.5*var(--u));
+  letter-spacing: .18em;
+}
+
+.num {
+  font-size: calc(54*var(--u));
+  color: #7775b0;
+  font-weight: 300;
+}
+
+.link {
+  font-size: calc(11*var(--u));
+}
+
+.small {
+  font-size: calc(9.5*var(--u));
+}
+
+.dash {
+  background: #a77cff;
+}
+
+.burger {
+  display: none;
+}
+
+.stage {
+  pointer-events: none;
+  z-index: 2;
+  position: fixed;
+  inset: 0;
+}
+
+#toast {
+  z-index: 6;
+  opacity: 0;
+  background: #14142a;
+  border-radius: 99px;
+  padding: 4px 14px;
+  font-size: 13px;
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  translate: -50%;
+}
+
+dialog {
+  color: #fff;
+  background: #080a1f;
+  width: min(90vw, 960px);
+  margin: auto;
+  padding: 12px;
+}
+
+video {
+  width: 100%;
+}
+
+@media (max-width: 700px) {
+  .burger {
+    font-size: calc(30*var(--u));
+    display: block;
+    top: 0;
+    right: 8px;
+  }
+
+  header > .btn, header nav {
+    display: none;
+  }
+
+  header nav.open {
+    background: #080a1d;
+    flex-direction: column;
+    padding: 8px;
+    display: flex;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+  }
+
+  header nav.open button {
+    padding: 8px;
+    font-size: 15px;
+    position: static;
+  }
+}
+
+/*# sourceMappingURL=_1ctak0rx2pgfl._.css.map*/
