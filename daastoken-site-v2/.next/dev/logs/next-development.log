@@ -1,14 +1,4 @@
-{"timestamp":"00:00:01.095","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:00:01.095","source":"Server","level":"LOG","message":"  We detected TypeScript in your project and reconfigured your tsconfig.json file for you. Strict-mode is set to false by default."}
-{"timestamp":"00:00:01.095","source":"Server","level":"LOG","message":"  The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:\n"}
-{"timestamp":"00:00:01.096","source":"Server","level":"LOG","message":"  \t- include was updated to add '.next/dev/types/**/*.ts'"}
-{"timestamp":"00:00:01.096","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:00:01.096","source":"Server","level":"LOG","message":"  The following mandatory changes were made to your tsconfig.json:\n"}
-{"timestamp":"00:00:01.096","source":"Server","level":"LOG","message":"  \t- moduleResolution was set to bundler (to match modern bundler resolution)"}
-{"timestamp":"00:00:01.096","source":"Server","level":"LOG","message":"  \t- jsx was set to react-jsx (next.js uses the React automatic runtime)"}
-{"timestamp":"00:00:01.097","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:00:01.213","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:00:01.213","source":"Server","level":"LOG","message":"✓ Generated AGENTS.md for AI agents. Set `agentRules: false` in next.config to disable."}
-{"timestamp":"00:00:01.214","source":"Server","level":"LOG","message":"✓ Generated upgrade instructions in AGENTS.md. Set `experimental.agentUpgrade: false` in next.config to disable."}
-{"timestamp":"00:00:09.704","source":"Server","level":"LOG","message":"○ Compiling / ..."}
-{"timestamp":"00:00:11.305","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:01.704","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:03.445","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:10.718","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:41.740","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
