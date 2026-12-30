@@ -1,0 +1,10 @@
+{
+  "app": {
+    "[project]/app/faq/page": [],
+    "[project]/app/page": [],
+    "[project]/app/testimonials/page": []
+  },
+  "appUsingSizeAdjust": false,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}
